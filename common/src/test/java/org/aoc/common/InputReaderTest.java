@@ -34,6 +34,6 @@ class InputReaderTest {
     @Test
     void missingInputGivesTheExpectedPath() {
         InputNotFoundException e = assertThrows(InputNotFoundException.class, () -> InputReader.readLines(2, false));
-        assertTrue(e.getMessage().endsWith("inputs/day02.txt"), e.getMessage());
+        assertTrue(e.getMessage().endsWith("inputs/day02_input.txt"), e.getMessage());
     }
 }

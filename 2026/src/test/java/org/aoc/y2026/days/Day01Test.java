@@ -14,8 +14,8 @@ import org.junit.jupiter.api.Test;
  */
 class Day01Test {
 
-    private static final Object PART1_EXAMPLE = null; // TODO: answer given in the puzzle text
-    private static final Object PART2_EXAMPLE = null; // TODO
+    private static final Object PART1_EXAMPLE = 186276; // 76 * 57 * 43
+    private static final Object PART2_EXAMPLE = 193050; // 45 * 78 * 55
 
     @BeforeEach
     void requireExampleInput() {

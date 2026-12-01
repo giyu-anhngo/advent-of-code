@@ -11,7 +11,8 @@ advent-of-code/
     └── src/
         ├── main/java/org/aoc/y2026/App.java          runs a day
         ├── main/java/org/aoc/y2026/days/DayNN.java   one class per day
-        ├── main/resources/inputs/                    dayNN.txt, dayNN_example.txt (not in git)
+        ├── main/resources/inputs/                    dayNN_input.txt, dayNN_example.txt,
+        │                                             dayNN_part01.txt, dayNN_part02.txt (not in git)
         └── test/java/org/aoc/y2026/days/DayNNTest    checks the example answers
 ```
 
@@ -48,8 +49,10 @@ mvn test                                            # all example tests
 
 ## A new day
 
-1. Save your input as `2026/src/main/resources/inputs/day03.txt` and the example from the puzzle
-   text as `day03_example.txt` (a second example, if any: `day03_example2.txt`).
+1. In `2026/src/main/resources/inputs/`, save:
+   - `day03_input.txt`: your puzzle input
+   - `day03_example.txt`: the example from the puzzle text (a second example, if any: `day03_example2.txt`)
+   - `day03_part01.txt` and `day03_part02.txt`: the puzzle text of each part, for reference (the code doesn't read them)
 2. Copy `Day01.java` to `Day03.java` and change the day number. `App` finds it by name; nothing
    else to register.
 3. Copy `Day01Test.java` to `Day03Test.java` and fill in the example answers from the puzzle text.

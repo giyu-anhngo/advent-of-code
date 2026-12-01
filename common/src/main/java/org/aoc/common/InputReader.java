@@ -11,14 +11,17 @@ import java.util.regex.Pattern;
 /**
  * Generic input readers. Files are classpath resources of the year module:
  * <ul>
- *   <li>{@code inputs/day01.txt} - the real input ({@code example = false})</li>
+ *   <li>{@code inputs/day01_input.txt} - the real input ({@code example = false})</li>
  *   <li>{@code inputs/day01_example.txt} - the example from the puzzle text ({@code example = true})</li>
  *   <li>any other suffix, e.g. {@code inputs/day01_example2.txt} via {@link #readLines(int, String)}</li>
  * </ul>
+ * The puzzle text itself sits next to them as {@code day01_part01.txt} and {@code day01_part02.txt};
+ * the code never reads those.
  * Puzzle-specific parsing belongs in the DayNN class, not here.
  */
 public final class InputReader {
 
+    public static final String INPUT = "_input";
     public static final String EXAMPLE = "_example";
 
     private static final Pattern NUMBER = Pattern.compile("-?\\d+");
@@ -107,6 +110,6 @@ public final class InputReader {
     }
 
     private static String suffix(boolean example) {
-        return example ? EXAMPLE : "";
+        return example ? EXAMPLE : INPUT;
     }
 }
