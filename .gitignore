@@ -1,0 +1,30 @@
+# Build output
+target/
+dependency-reduced-pom.xml
+
+# Puzzle inputs and examples: the Advent of Code author asks not to publish them.
+# They stay on this machine only; .gitkeep keeps the folders in git.
+**/src/main/resources/inputs/*
+!**/src/main/resources/inputs/.gitkeep
+
+# AoC session cookie and other local secrets
+.aoc-session
+.env
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse / VS Code
+.classpath
+.project
+.settings/
+.factorypath
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

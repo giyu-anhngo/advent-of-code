@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.aoc</groupId>
+        <artifactId>advent-of-code</artifactId>
+        <version>1.0-SNAPSHOT</version>
+    </parent>
+
+    <!-- Copied as-is from advent-of-code-2025. Self-contained: it keeps its own Day
+         interface and InputReader, so it does not depend on aoc-common. -->
+    <artifactId>aoc-2025</artifactId>
+    <name>Advent of Code 2025</name>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <configuration>
+                    <mainClass>org.aoc.App</mainClass>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>
